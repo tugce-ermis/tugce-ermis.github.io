@@ -162,6 +162,8 @@ section { padding: 0; }
 .awards strong { display: block; font-weight: 500; }
 .awards span { color: var(--muted); font-size: .92rem; }
 
+
+
 footer {
   margin-top: 4rem;
   padding: 1.75rem 0;
