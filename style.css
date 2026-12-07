@@ -1,6 +1,6 @@
 :root {
-  --accent: #800020;
-  --accent-dark: #5c0017;
+  --accent: #5e0b1f;
+  --accent-dark: #3f0614;
   --fg: #232323;
   --muted: #666;
   --card: #ffffff;
@@ -165,7 +165,7 @@ section { padding: 0; }
 footer {
   margin-top: 4rem;
   padding: 1.75rem 0;
-  background: #3a0a16;
+  background: #2a060f;
   color: #e5cdd3;
   font-size: .85rem;
   text-align: center;
